@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新店住宅影像交件</title>
+<meta name="claude:search" content="室內設計案的影像交件頁：上方是空間大圖和雲端資料夾入口，下面可以直接看短影片、依空間瀏覽照片，並逐支、逐張下載。白底、深木色文字的簡潔單頁，類似攝影師給客戶的線上相簿。">
+<meta name="robots" content="noindex,nofollow">
+<style>
+@font-face{font-family:"Hanken Grotesk";font-weight:200 500;font-display:swap;src:url(font/hanken300.woff2) format("woff2")}
+@font-face{font-family:"Zen Kaku Gothic Antique";font-weight:300;font-display:swap;src:url(font/zen300.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans TC";font-weight:100;font-display:swap;src:url(font/noto100.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans TC";font-weight:300 500;font-display:swap;src:url(font/noto300.woff2) format("woff2")}
+:root{color-scheme:light;--bg:#fff;--ink:#2a1f1a;--soft:#6d625b;--line:#e2dedb;--stone:#f1efed;--accent:#c4501b;--g:max(4vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 "Hanken Grotesk","Noto Sans TC","PingFang TC",sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero{height:clamp(300px,60vh,680px);width:100%;object-fit:cover}
+.wrap{max-width:1400px;margin:0 auto;padding-inline:var(--g)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 6vw;padding-block:clamp(28px,4vw,56px) clamp(48px,6vw,88px);align-items:end}
+h1{font-family:"Noto Sans TC",sans-serif;font-weight:100;color:#17100c;letter-spacing:.03em;font-size:clamp(42px,5.6vw,72px);line-height:1.2;margin:0}
+.by{margin:10px 0 0;color:var(--soft)}
+.cloud a{display:flex;align-items:center;gap:16px;min-height:68px;border-top:1px solid var(--line);transition:color .2s}
+.cloud a:last-child{border-bottom:1px solid var(--line)}
+.cloud b{font-family:"Zen Kaku Gothic Antique","Noto Sans TC",sans-serif;font-weight:300;color:#17100c;letter-spacing:.04em;font-size:23px;line-height:1.3;white-space:nowrap;flex:none}
+.cloud span{color:var(--soft);font-size:15px}
+.cloud i{margin-left:auto;font-style:normal;font-size:15px;color:var(--soft);display:flex;gap:8px;align-items:center;white-space:nowrap}
+.cloud a:hover{color:var(--accent)}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.films{background:var(--stone)}
+section>.wrap{padding-block:clamp(40px,5vw,72px)}
+.head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin-bottom:24px}
+h2{font-family:"Zen Kaku Gothic Antique","Noto Sans TC",sans-serif;font-weight:300;color:#17100c;letter-spacing:.04em;font-size:clamp(32px,3.4vw,46px);line-height:1.2;margin:0}
+.reel{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 16px}
+.long{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:28px 20px}
+.play{display:block;width:100%;position:relative;overflow:hidden;background:#ddd}
+.reel .play{aspect-ratio:9/16}.long .play{aspect-ratio:16/9}
+.play img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.play:hover img{transform:scale(1.03)}
+.play span{position:absolute;left:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.play svg{fill:currentColor;stroke:none;width:16px;height:16px;margin-left:2px}
+.play time{position:absolute;right:12px;bottom:18px;color:#fff;font-size:14px;text-shadow:0 1px 6px #000a}
+h3{text-wrap:balance;font-weight:300;font-size:16px;line-height:1.5;margin:12px 0 0}
+.dl{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:15px;color:var(--soft)}
+.dl:hover{color:var(--accent)}
+.tabs{display:flex;flex-wrap:wrap;gap:4px 22px}
+.tabs button{min-height:44px;color:var(--soft);border-bottom:2px solid transparent}
+.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--accent)}
+#grid{display:flex;flex-wrap:wrap;gap:8px}
+#grid button[hidden]{display:none}#grid button{flex:none;width:var(--w,100%);background:var(--stone);cursor:zoom-in}
+#grid img{width:100%;height:100%;object-fit:cover;transition:opacity .2s}
+#grid button:hover img{opacity:.88}
+footer{border-top:1px solid var(--line)}
+footer .wrap{padding-block:28px 40px;display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;color:var(--soft);font-size:15px}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#17110e;color:#f4f1ee}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+dialog::backdrop{background:#17110e}
+.stage{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;padding:12px;min-height:0}
+.stage img,.stage video{max-width:100%;max-height:100%;object-fit:contain}
+.stage>*{grid-area:1/1}
+.bar{display:flex;align-items:center;gap:6px;padding:6px 12px max(10px,env(safe-area-inset-bottom))}
+.bar p{margin:0 auto 0 6px;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar button,.bar a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:15px;padding-inline:8px;flex:none}
+.bar [hidden]{display:none}
+.bar :focus-visible{outline-color:#fff}
+@media(max-width:1000px){.reel{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.top{grid-template-columns:minmax(0,1fr)}.hero{height:46vh}.top{gap:24px;padding-block:24px 40px}.by{margin-top:6px;font-size:15px}.cloud a{min-height:72px;gap:12px}.cloud b{font-size:22px}
+.head{margin-bottom:18px}
+.reel{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scroll-padding-inline:var(--g);scrollbar-width:none}
+.reel article{flex:0 0 min(62vw,260px);scroll-snap-align:start}
+.tabs{flex-wrap:nowrap;gap:18px;width:calc(100% + var(--g)*2);margin-inline:calc(var(--g)*-1);padding-inline:var(--g);overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;white-space:nowrap;font-size:15px}
+.reel::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}
+#grid{gap:6px}}
+@media(max-width:680px){.bar:has(#get2:not([hidden])){flex-wrap:wrap}.bar:has(#get2:not([hidden])) p{flex:1 0 100%;margin:4px 6px 0}.bar:has(#get2:not([hidden])) #get2{margin-right:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* 液態玻璃：只用在浮在內容上的控制項（播放鈕、照片分類列、放大檢視工具列） */
+:root{--glass:rgba(255,255,255,.58);--edge:inset 0 0 0 .5px rgba(42,31,26,.22),inset 0 1px 1px rgba(255,255,255,.95),inset 0 -1px 1px rgba(255,255,255,.45),0 6px 24px rgba(42,31,26,.14)}
+.play span,.tabs,.bar{-webkit-backdrop-filter:blur(14px) saturate(1.7);backdrop-filter:blur(14px) saturate(1.7);background:var(--glass);box-shadow:var(--edge)}
+.play span{width:46px;height:46px;background:rgba(255,255,255,.3);-webkit-backdrop-filter:blur(7px) saturate(1.6);backdrop-filter:blur(7px) saturate(1.6);color:#fff;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.25),inset 0 1px 1px rgba(255,255,255,.9),inset 0 -1px 1px rgba(255,255,255,.35),0 3px 14px rgba(0,0,0,.22);transition:transform .25s}
+.play span svg{filter:drop-shadow(0 1px 2px #0007)}
+.play:hover span{transform:scale(1.08)}
+.head:has(.tabs){display:contents}
+.tabs{position:sticky;top:12px;z-index:5;display:flex;flex-wrap:nowrap;gap:2px;width:fit-content;max-width:100%;margin:-58px 0 24px auto;padding:4px;border-radius:999px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{position:relative;z-index:1;flex:none;white-space:nowrap;min-height:44px;padding:0 16px;border:0;border-radius:999px;color:#4d433d;font-size:15px;transition:background .25s}
+.tabs button[aria-pressed=true]{color:var(--ink);border:0}
+.pill{position:absolute;left:0;top:4px;height:44px;border-radius:999px;background:rgba(255,255,255,.72);box-shadow:inset 0 0 0 .5px rgba(42,31,26,.1),inset 0 1px 1px #fff,0 1px 3px rgba(42,31,26,.18),0 5px 14px rgba(42,31,26,.16);pointer-events:none;transition:transform .55s cubic-bezier(.3,1.35,.45,1),width .45s cubic-bezier(.3,1.2,.45,1)}
+@media(max-width:680px){.pill{top:3px}}
+#grid{scroll-margin-top:76px}
+.bar{--glass:rgba(255,255,255,.13);width:min(560px,calc(100% - 24px));margin:0 auto max(14px,env(safe-area-inset-bottom));padding:4px 8px;border-radius:999px;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.18),inset 0 1px 1px rgba(255,255,255,.45),0 8px 28px rgba(0,0,0,.35)}
+.bar p{margin-left:12px}
+@media(max-width:680px){.tabs{margin:16px auto 16px;padding:3px}.tabs button{padding:0 7px;font-size:15px;letter-spacing:0}.bar:has(#get2:not([hidden])){border-radius:28px}}
+/* 滿版首屏 */
+.cover{position:relative;height:100svh;min-height:600px;overflow:hidden;background:#17110e;color:#fff;isolation:isolate}
+.slides{position:absolute;inset:0;z-index:-1}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--p,50% 50%);opacity:0;animation:fade 21s linear infinite;animation-delay:calc(var(--i)*7s - 1.4s)}
+.slides::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,12,8,.78),rgba(20,12,8,.46) 32%,rgba(20,12,8,0) 64%)}
+@keyframes fade{0%{opacity:0;transform:scale(1)}6.67%{opacity:1}33.33%{opacity:1}40.00%{opacity:0;transform:scale(1.07)}100%{opacity:0;transform:scale(1)}}
+.cover .top{position:absolute;inset:auto 0 0;padding-bottom:clamp(28px,4.5vw,60px);align-items:end}
+.cover h1{color:#fff;font-size:clamp(50px,8vw,116px);line-height:1.1;text-shadow:0 2px 30px rgba(20,12,8,.35)}
+.cover .by{color:#fff;font-size:17px;margin-top:14px}
+.cover .cloud{justify-self:end;width:min(100%,460px);padding:6px;border-radius:30px;background:rgba(40,28,22,.26);-webkit-backdrop-filter:blur(20px) saturate(1.8);backdrop-filter:blur(20px) saturate(1.8);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.28),inset 0 1px 1px rgba(255,255,255,.65),inset 0 -1px 1px rgba(255,255,255,.2),0 12px 40px rgba(0,0,0,.28)}
+.cover .cloud a{border:0!important;min-height:70px;padding:0 18px;border-radius:24px;transition:background .25s}.cover .cloud a:hover,.cover .cloud a:active{background:rgba(255,255,255,.16)}
+.cover .cloud b,.cover .cloud span,.cover .cloud i,.cover .cloud a:hover{color:#fff}
+.cover .cloud a svg{transition:transform .25s}.cover .cloud a:hover svg{transform:translate(3px,-3px)}
+@media(max-width:680px){.cover .top{gap:22px;padding-bottom:max(20px,env(safe-area-inset-bottom))}.cover h1{font-size:clamp(46px,14vw,64px)}.cover .by{margin-top:8px;font-size:15px}.cover .cloud a{min-height:64px;padding:0 14px}.slides img{object-position:var(--m,50% 50%)}}
+@media(prefers-reduced-motion:reduce){.slides img{animation:none}.slides img:first-child{opacity:1}}
+/* Apple 的連續曲率圓角：支援的瀏覽器用 superellipse，內外層同心；不支援就是一般圓角 */
+@supports (corner-shape:superellipse(1.6)){.cover .cloud,.cover .cloud a{corner-shape:superellipse(1.6)}.cover .cloud{border-radius:42px}.cover .cloud a{border-radius:36px}}
+.edge{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.cover .cloud{position:relative}
+.cover .cloud.ap{corner-shape:round;border-radius:0;box-shadow:none}.cover .cloud.ap a{corner-shape:round;border-radius:0}
+/* 折射（Chrome 系）：先輕微模糊再走透鏡濾鏡；其他瀏覽器維持上面的模糊＋高光 */
+.lens .cover .cloud{background:rgba(40,28,22,.32);backdrop-filter:blur(3px) url(#lz-cloud) saturate(1.5)}
+.lens .tabs{background:rgba(255,255,255,.62);backdrop-filter:blur(4px) url(#lz-tabs) saturate(1.6)}
+.lens .play span{background:rgba(255,255,255,.16);backdrop-filter:blur(1.5px) url(#lz-play) saturate(1.4)}
+/* 浮起與按壓：陰影另放一層（面板本身被曲線裁切，畫不出外陰影）；按下放大、從觸點發亮、放開回彈 */
+.lift{position:relative;justify-self:end;width:min(100%,460px);transform:translate3d(var(--tx,0px),var(--ty,0px),0) scale(var(--sx,1),var(--sy,1));transition:transform .7s cubic-bezier(.2,1.7,.35,1)}
+.lift.on{transition-duration:.22s;transition-timing-function:cubic-bezier(.2,.8,.3,1)}
+.lift::before{content:"";position:absolute;inset:0;border-radius:25px;box-shadow:0 2px 6px rgba(10,5,2,.3),0 14px 28px rgba(10,5,2,.34),0 34px 70px rgba(10,5,2,.42);transition:box-shadow .5s}
+.lift.on::before{box-shadow:0 4px 10px rgba(10,5,2,.26),0 24px 44px rgba(10,5,2,.36),0 54px 96px rgba(10,5,2,.46)}
+.cover .lift .cloud{width:100%}
+.cloud span{white-space:nowrap}
+/* 一行放不下（窄螢幕或說明較長）：兩排一起改成名稱在上、說明在下 */
+.cover .cloud.two a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;align-content:center;min-height:78px}
+.cloud.two b{grid-area:1/1}.cloud.two span{grid-area:2/1;white-space:normal;line-height:1.5}.cloud.two i{grid-area:1/2/3/3}
+@media(max-width:940px){.cover .top{grid-template-columns:minmax(0,1fr);gap:24px}.lift{justify-self:start}}
+@media(max-width:680px){.lift{width:100%}}
+@media(max-width:380px){.tabs button{padding:0 5px!important;font-size:14px!important}}
+.glow{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .6s;border-radius:inherit;background:radial-gradient(circle 190px at var(--x,50%) var(--y,50%),rgba(255,255,255,.34),rgba(255,255,255,.1) 45%,transparent 72%)}
+.on>.glow,.on>.cloud>.glow{opacity:1;transition-duration:.12s}
+.tabs{transition:scale .6s cubic-bezier(.2,1.8,.35,1)}.tabs.on{scale:1.035;transition-duration:.18s}
+.play span{transition:transform .6s cubic-bezier(.2,2,.35,1)}.play:active span{transform:scale(1.22);transition-duration:.14s}
+/* 高光沿邊緣走，跟著游標或捲動移動 */
+.rim{position:absolute;inset:0;border-radius:inherit;padding:1.2px;pointer-events:none;background:conic-gradient(from var(--la,-45deg),#fff,rgba(255,255,255,.15) 22%,rgba(255,255,255,.1) 34%,rgba(255,255,255,.8) 50%,rgba(255,255,255,.12) 66%,rgba(255,255,255,.15) 80%,#fff);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.play span{position:absolute}
+@media(prefers-reduced-transparency:reduce){.lens .cover .cloud,.lens .tabs,.lens .play span{backdrop-filter:none}.cover .cloud,.lens .cover .cloud{background:#322a26}.lens .tabs{background:#fff}.lens .play span{background:#fff}.rim{display:none}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.tabs{background:#fffffff2}.play span{background:#0006}}
+@media(prefers-reduced-transparency:reduce){.tabs{background:#fff}.play span{background:#fff;color:inherit}.bar{background:#322a26}}
+/* == iOS 27 玻璃（數值由 Apple 原版元件量得；改之前看 玻璃_iOS27.py）== */
+:root .cover .lift .cloud{background:rgba(120,120,120,.289);-webkit-backdrop-filter:blur(14px) saturate(1.36);backdrop-filter:blur(14px) saturate(1.36)}
+/* 同樣的飽和度 Safari 算出來比 Chrome 淡一點，所以分開給 */
+:root.lens .cover .lift .cloud{backdrop-filter:blur(14px) saturate(1.25)}
+:root .lift::before{inset:0;border-radius:25px;box-shadow:0 5px 20px rgba(0,0,0,.2)}
+:root .lift.on::before{box-shadow:0 10px 34px rgba(0,0,0,.28)}
+.hair{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+:root .tabs{background:rgba(247,247,247,.577);-webkit-backdrop-filter:blur(6px) saturate(2.25);backdrop-filter:blur(6px) saturate(2.25);box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 #fff,inset 0 4px 5px -2px rgba(255,255,255,.55),inset 0 -4px 5px -2px rgba(255,255,255,.5),0 0 0 .5px rgba(0,0,0,.14),0 2px 16px rgba(0,0,0,.05)}
+/* 字用近黑色（Apple 也是），分類列壓在黑色電視、門上才看得清楚 */
+:root .tabs button{color:#17100c}
+:root .bar,:root .play span{background:rgba(120,120,120,.289);-webkit-backdrop-filter:blur(14px) saturate(1.25);backdrop-filter:blur(14px) saturate(1.25);box-shadow:inset 0 .5px 0 rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.17),inset 0 -.5px 0 rgba(255,255,255,.15),inset 0 -1px 0 rgba(255,255,255,.12),inset 0 3px 5px -2px rgba(255,255,255,.08),0 0 0 .5px rgba(0,0,0,.4),0 2px 24px rgba(0,0,0,.11)}
+:root .play .rim{display:none}
+@media(prefers-reduced-transparency:reduce){:root .cover .lift .cloud,:root .bar,:root .play span{background:#3a3633;-webkit-backdrop-filter:none;backdrop-filter:none}:root .tabs{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
+/* == iOS 27 玻璃結束 == */
+/*QC1223*/
+dialog{width:100%}html:has(dialog[open]){overflow:hidden}
+.nb{white-space:nowrap}
+.play::after{content:"";position:absolute;inset:auto 0 0;height:88px;background:linear-gradient(#0000,#0000008c);pointer-events:none}
+.play span,.play time{z-index:1}
+article{display:flex;flex-direction:column}article .play{flex:none}article .dl{margin-top:auto;align-self:flex-start}
+@media(min-width:681px){.head:has(.tabs) h2{min-height:52px;display:flex;align-items:center;margin-bottom:24px}.tabs{margin-top:-76px}}
+/*end*/
+/*XD1223*/
+.cloud b{font-family:"Noto Sans TC",sans-serif}
+/*XD end*/
+</style>
+</head>
+<body>
+<header class="cover"><div class="slides"><img src="img/cover1.jpg" alt="吧台、樓梯畫與客廳窗景" style="--i:0;--p:50% 60%;--m:6% 50%"><img src="img/cover2.jpg" alt="客廳沙發與玄關，人走過的動態" style="--i:1;--p:50% 60%;--m:74% 50%"><img src="img/cover3.jpg" alt="客廳窗景、沙發與圓几" style="--i:2;--p:50% 60%;--m:55% 50%"></div><div class="wrap top">
+<div><h1>新店住宅</h1><p class="by">謝宜錚設計師</p></div>
+<nav class="cloud" aria-label="雲端資料夾" id="cloud"></nav>
+</div></header>
+<main id="main"></main>
+<footer><div class="wrap"><span>空間設計　謝宜錚設計師</span><span>影像　候鳥影像工作室 Honew Studio</span></div></footer>
+<dialog id="dlg" aria-label="放大檢視"><div class="stage" id="stage"></div>
+<div class="bar"><p id="cap"></p><a id="get" target="_blank" rel="noopener"></a><a id="get2" target="_blank" rel="noopener" hidden></a><button id="prev" aria-label="上一個"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" aria-label="下一個"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button id="shut" aria-label="關閉"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></dialog>
+<script>
+{
+const D={"fill": 1, "folders": [{"name": "網頁檔", "note": "14 張，長邊 3000，17 MB", "id": "1z44yDi9EYIr0Ltdupb6bP32uPBBvWsk9"}, {"name": "印刷檔", "note": "14 張，長邊 6000，118 MB", "id": "10wrCHOq_DKolKX6J40sRXgwVO9J94RZ9"}], "shorts": [], "longs": [], "photos": [{"n": "新店住宅-01_網頁", "room": "客廳", "r": 1.5, "id": "1WQVoJjoCfR0Hodib_X0ihb1PxMXN73yA", "pid": "1o8COx9RUiAnVlie2e7S6RJBKwfxtLaQz"}, {"n": "新店住宅-02_網頁", "room": "客廳", "r": 1.5, "id": "1oZuAVqtqaRhxBMI-RfA69M6ru0Jae2dO", "pid": "1qY07uO-gTGqYKelhtS8JWJqDnSzJPZ_N"}, {"n": "新店住宅-03_網頁", "room": "客廳", "r": 1.5789, "id": "174DxJunmat8-iek12_mGORASRITOl7ZQ", "pid": "1E7Vk2-a-WR55PhCAAwlCZVTvUX_l-Lgj"}, {"n": "新店住宅-04_網頁", "room": "客廳", "r": 0.6667, "id": "1oon4LiKe8ftk8jSNbR9BypwU8bW4O45J", "pid": "1aricFwITSrcuM2gIH6We9fCsjnO3F_JB"}, {"n": "新店住宅-05_網頁", "room": "吧台", "r": 1.5, "id": "1ePGHpLxcdZbpAdPYjoci-geIiFsPM3nK", "pid": "1Zis9S4ADs_4huTy6s9a1A8AH66ocX-U1"}, {"n": "新店住宅-06_網頁", "room": "吧台", "r": 1.5817, "id": "1n3vhV9nhrvVTcBQnA9Grya05H4Yu0_PU", "pid": "1bOETY-mTUbnylxo1Ts-upY_7uTmuTa_3"}, {"n": "新店住宅-07_網頁", "room": "吧台", "r": 1.5, "id": "1jp1TcuBNBi5JDltMEsbsiDi03cjlfPZS", "pid": "15Fvp6vfSyj9l_5iI6W4KU2GjLP0fYkCv"}, {"n": "新店住宅-08_網頁", "room": "吧台", "r": 1.5, "id": "1Cby3_P3gbXaZMn4Bl2j7fZKSvRNvSsn5", "pid": "1i0qwTU70b4Ec7xisAO2L-bRmlbjQAG1K"}, {"n": "新店住宅-09_網頁", "room": "吧台", "r": 0.6667, "id": "105SaT1EAkrY4VXBOOt8G8gX9WX95njAm", "pid": "1gfzorFaz1Am_nwzDNCmW_K8QocFyebjA"}, {"n": "新店住宅-10_網頁", "room": "玄關", "r": 0.6667, "id": "1f3XuC59nh3TFkxbws-hf_e0etsgbFz4E", "pid": "1bUzcQ0sNb7ocanvR2xxAaoYRC7Dm3Y3R"}, {"n": "新店住宅-11_網頁", "room": "臥室", "r": 0.6667, "id": "1o9MDbDBQJ1xbmoWU_03HWXqF85qPICAF", "pid": "1c-bVxfFmfrMxoUeMWxY5VdUrYW5EU3IX"}, {"n": "新店住宅-12_網頁", "room": "臥室", "r": 0.6667, "id": "1aLPYaLOU-5gWodszlegt27aqpMYuN2fI", "pid": "1osxB4NUMn_60lENRXplBIw0fPrmFce8S"}, {"n": "新店住宅-13_網頁", "room": "臥室", "r": 0.6667, "id": "1muoFtxCIqXmbBS4mY1BRdurdm4m3VeXX", "pid": "1Vjr0w5X0cXUwDmPNCa11lWVn3YmQb34S"}, {"n": "新店住宅-14_網頁", "room": "浴室", "r": 0.6667, "id": "1b86bPSzPkH876YuJCXNWVPvN77qFx4j9", "pid": "1nvCYsmGjCpk_cK1IU-9GtfYxmDIAr3k7"}]};
+const $=i=>document.getElementById(i);
+const down='<svg viewBox="0 0 24 24"><path d="M12 4v11m-5-4 5 5 5-5M5 20h14"/></svg>',out='<svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>',tri='<svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>';
+const file=id=>'https://drive.google.com/uc?export=download&id='+id,dir=id=>'https://drive.google.com/drive/folders/'+id;
+const ext='target="_blank" rel="noopener"';
+const mmss=s=>Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0');
+$('cloud').innerHTML=D.folders.map(f=>`<a href="${dir(f.id)}" ${ext}><b>${f.name}</b><span>${f.note}</span><i>開啟雲端 ${out}</i></a>`).join('');
+const film=(k,name,cls)=>D[k].length?`<section class="films"><div class="wrap"><div class="head"><h2>${name}</h2></div><div class="${cls}">${D[k].map((v,i)=>`<article><button class="play" data-k="${k}" data-i="${i}" aria-label="播放：${v.t}"><img src="${v.poster}" alt="" loading="lazy"><span>${tri}</span><time>${mmss(v.s)}</time></button><h3>${v.t.replace(/為什麼/g,'<span class="nb">為什麼</span>')}</h3><a class="dl" href="${file(v.id)}" ${ext} aria-label="下載影片：${v.t}">${down}下載影片</a></article>`).join('')}</div></div></section>`:'';
+const rooms=[...new Set(D.photos.map(p=>p.room))];
+$('main').innerHTML=film('shorts','短影片','reel')+film('longs','長影片','long')+(D.photos.length?`<section><div class="wrap"><div class="head"><h2>照片</h2><div class="tabs" id="tabs">${['全部',...rooms].map((r,i)=>`<button data-r="${r}" aria-pressed="${!i}">${r} ${i?D.photos.filter(p=>p.room===r).length:D.photos.length}</button>`).join('')}</div></div><div id="grid">${D.photos.map((p,i)=>`<button data-k="photos" data-i="${i}" data-r="${p.room}" style="--r:${p.r}" aria-label="放大 ${p.room} ${p.n}"><img src="img/s/${p.n}.jpg" alt="${p.room}" loading="lazy" style="aspect-ratio:${p.r}"></button>`).join('')}</div></div></section>`:'');
+let list=[],cur=0,kind='';
+// 換片或關閉時把上一支的下載切斷，不然會在背景繼續抓、拖慢下一支
+const stopFilm=()=>{const v=$('stage').querySelector('video');if(v){v.pause();v.removeAttribute('src');v.load();}};
+const show=i=>{stopFilm();cur=(i+list.length)%list.length;const x=list[cur],ph=kind==='photos';
+$('stage').innerHTML=ph?`<img src="img/s/${x.n}.jpg" alt=""><img src="img/l/${x.n}.jpg" alt="${x.room}">`:`<video src="${x.src}" poster="${x.poster}" controls autoplay playsinline></video>`;
+if(ph){const [a,b]=$('stage').children;b.onload=()=>a.remove();}
+$('cap').textContent=ph?`${cur+1} / ${list.length}　${x.room}`:x.t;
+$('get').innerHTML=down+(x.pid?'網頁檔':'下載');$('get').href=file(x.id);$('get2').hidden=!x.pid;if(x.pid){$('get2').innerHTML=down+'印刷檔';$('get2').href=file(x.pid);}};
+let room='全部';
+// 手機版：一張滿版、兩張並排輪流；並排的依比例分寬度，同高不裁切
+const lay=()=>{const g=$('grid');if(!g)return;const v=[...g.children].filter(b=>!b.hidden),r=b=>+b.style.getPropertyValue('--r');let big=true;
+if(innerWidth>680){const W=g.clientWidth,H=W>1000?250:235,put=(q,full)=>{const s=q.reduce((t,b)=>t+r(b),0),f=full?1:Math.min(1,s*H*1.25/W);for(const b of q)b.style.setProperty('--w',`calc((100% - ${8*(q.length-1)+.5}px)*${r(b)/s*f})`);};
+/* fill_last：整頁一起算怎麼分排，每排都滿、高度最接近，不留孤零零一張 */
+if(D.fill){const c=[0],p=[];for(let j=1;j<=v.length;j++){c[j]=1/0;for(let i=j-1,s=0;i>=0;i--){s+=r(v[i]);const e=c[i]+Math.log(W/s/H)**2;if(e<c[j]){c[j]=e;p[j]=i;}}}
+for(let j=v.length;j;j=p[j]){const q=v.slice(p[j],j);put(q,W/q.reduce((t,b)=>t+r(b),0)<H*1.5);}return;}
+let q=[],s=0;for(const b of v){const n=s+r(b);if(q.length&&Math.abs(W/s-H)<Math.abs(W/n-H)){put(q,1);q=[];s=0;}q.push(b);s+=r(b);}if(q.length)put(q,W/s<H*1.25);return;}
+for(let i=0;i<v.length;){const a=v[i],b=v[i+1],tall=r(a)<1,same=b&&(r(b)<1)===tall;
+if(same&&(tall||!big)){const s=r(a)+r(b);for(const x of[a,b])x.style.setProperty('--w',`calc((100% - 6.5px)*${r(x)/s})`);i+=2;big=true;}
+else{a.style.setProperty('--w','100%');i++;big=false;}}};lay();addEventListener('resize',()=>{lay();slide();optics();});
+const pill=document.createElement('span');pill.className='pill';$('tabs')?.append(pill);
+const slide=()=>{if(!$('tabs'))return;const b=$('tabs').querySelector('[aria-pressed=true]');pill.style.width=b.offsetWidth+'px';pill.style.transform=`translateX(${b.offsetLeft}px)`;const t=$('tabs');t.scrollLeft=Math.max(b.offsetLeft+b.offsetWidth+4-t.clientWidth,Math.min(t.scrollLeft,b.offsetLeft-4));};
+document.fonts.ready.then(()=>{pill.style.transition='none';slide();pill.offsetWidth;pill.style.transition='';});
+/* Apple 連續曲率圓角：直接畫那條曲線，不靠瀏覽器支援；內圓角 = 外圓角 − 間距 */
+const apple=(w,h,r)=>{r=Math.min(r,Math.min(w,h)/2/1.528665);const a=1.528665*r,b=1.08849296*r,c=.86840694*r,d=.63149379*r,e=.07491139*r,f=.37282383*r,g=.16905956*r;
+return `M${a} 0H${w-a}C${w-b} 0 ${w-c} 0 ${w-d} ${e}C${w-f} ${g} ${w-g} ${f} ${w-e} ${d}C${w} ${c} ${w} ${b} ${w} ${a}V${h-a}C${w} ${h-b} ${w} ${h-c} ${w-e} ${h-d}C${w-g} ${h-f} ${w-f} ${h-g} ${w-d} ${h-e}C${w-c} ${h} ${w-b} ${h} ${w-a} ${h}H${a}C${b} ${h} ${c} ${h} ${d} ${h-e}C${f} ${h-g} ${g} ${h-f} ${e} ${h-d}C0 ${h-c} 0 ${h-b} 0 ${h-a}V${a}C0 ${b} 0 ${c} ${e} ${d}C${g} ${f} ${f} ${g} ${d} ${e}C${c} 0 ${b} 0 ${a} 0Z`;};
+const round=()=>{const p=$('cloud'),as=[...p.querySelectorAll('a')];if(!as.length)return;p.classList.add('ap');p.classList.remove('two');p.classList.toggle('two',as.some(x=>x.scrollWidth>x.clientWidth||x.children[1].scrollWidth>x.children[1].clientWidth+1||x.lastElementChild.getBoundingClientRect().right>x.getBoundingClientRect().right-10));
+const inner=Math.min(22,...as.map(x=>x.offsetHeight/2/1.528665)),d=apple(p.offsetWidth,p.offsetHeight,inner+6);
+p.style.clipPath=`path("${d}")`;as.forEach(x=>x.style.clipPath=`path("${apple(x.offsetWidth,x.offsetHeight,inner)}")`);
+p.querySelector('.edge')?.remove();{const W=p.offsetWidth,H=p.offsetHeight,g=(id,c,a)=>`<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="${H}">${a.map(([y,o])=>`<stop offset="${y/H}" stop-color="${c}" stop-opacity="${o}"/>`).join('')}</linearGradient>`;
+p.parentNode.querySelector('.hair')?.remove();
+p.insertAdjacentHTML('beforeend',`<svg class="edge" aria-hidden="true"><defs>${g('gh','#fff',[[0,1],[1.2,1],[3,.5],[7,.4],[12,.3],[18,.2],[26,.12],[34,.05],[H-34,.05],[H-26,.1],[H-18,.16],[H-12,.24],[H-7,.3],[H-3,.4],[H-1.2,.75],[H,.75]])}</defs>${[[1,.2],[2,.17],[5,.022],[9,.014],[15,.01]].map(([w,o])=>`<path d="${d}" fill="none" stroke="url(#gh)" stroke-width="${w}" stroke-opacity="${o}"/>`).join('')}</svg>`);
+p.insertAdjacentHTML('beforebegin',`<svg class="hair" aria-hidden="true"><defs>${g('gd','#000',[[0,0],[2,0],[7,.15],[12,.22],[18,.3],[26,.5],[32,.65],[H-32,.65],[H-26,.5],[H-18,.3],[H-12,.2],[H-7,.12],[H-2,0],[H,0]])}<clipPath id="go"><path clip-rule="evenodd" d="M-9 -9H${W+9}V${H+9}H-9Z${d}"/></clipPath></defs><path d="${d}" fill="none" stroke="url(#gd)" stroke-width="1" clip-path="url(#go)"/></svg>`);}/*iOS27邊結束*/};
+/* 透鏡：邊緣一圈把背景往內折，越靠邊折越多，中間不動；ca 是邊緣的微量色散 */
+const chrome=!!navigator.userAgentData||/Chrome\//.test(navigator.userAgent);
+const lens=(el,id,rad,rim,pow,ca)=>{const w=el.offsetWidth,h=el.offsetHeight;if(!w||!h)return;const R=Math.min(rad,w/2,h/2),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d'),m=x.createImageData(w,h),D=m.data;
+for(let j=0,k=0;j<h;j++)for(let i=0;i<w;i++,k+=4){const px=i+.5-w/2,py=j+.5-h/2,qx=Math.abs(px)-w/2+R,qy=Math.abs(py)-h/2+R,ox=Math.max(qx,0),oy=Math.max(qy,0),l=Math.hypot(ox,oy);
+const dep=R-l-Math.min(Math.max(qx,qy),0);let nx,ny;if(l>0){nx=ox/l;ny=oy/l;}else if(qx>qy){nx=1;ny=0;}else{nx=0;ny=1;}
+const t=Math.max(0,1-Math.max(dep,0)/rim),a=1-Math.sqrt(1-t*t);D[k]=128-127*a*nx*Math.sign(px);D[k+1]=128-127*a*ny*Math.sign(py);D[k+2]=128;D[k+3]=255;}
+x.putImageData(m,0,0);let s=$('lz');if(!s){document.body.insertAdjacentHTML('beforeend','<svg id="lz" width="0" height="0" style="position:absolute" aria-hidden="true"></svg>');s=$('lz');}
+document.getElementById(id)?.remove();const dm=(p,o)=>`<feDisplacementMap in="SourceGraphic" in2="m" scale="${p}" xChannelSelector="R" yChannelSelector="G" result="${o}"/>`,ch=(o,n)=>`<feColorMatrix in="${o}" values="${[0,1,2].map(q=>[0,1,2].map(z=>z===q&&q===n?1:0).join(' ')+' 0 0').join(' ')} 0 0 0 1 0" result="${o}c"/>`;
+s.insertAdjacentHTML('beforeend',`<filter id="${id}" filterUnits="userSpaceOnUse" x="0" y="0" width="${w}" height="${h}" color-interpolation-filters="sRGB"><feImage href="${c.toDataURL()}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="m"/>${ca?dm(pow*(1+ca),'r')+ch('r',0)+dm(pow,'g')+ch('g',1)+dm(pow*(1-ca),'b')+ch('b',2)+'<feBlend in="rc" in2="gc" mode="screen" result="rg"/><feBlend in="rg" in2="bc" mode="screen"/>':dm(pow,'o')}</filter>`);};
+const optics=()=>{if(!chrome)return;lens($('cloud'),'lz-cloud',28,30,90,.12);if($('tabs'))lens($('tabs'),'lz-tabs',26,18,44,0);const p=document.querySelector('.play span');if(p)lens(p,'lz-play',23,17,40,.1);document.documentElement.classList.add('lens');};
+optics();new ResizeObserver(optics).observe($('cloud'));
+document.querySelectorAll('.play span').forEach(e=>e.insertAdjacentHTML('beforeend','<i class="rim"></i>'));
+{let q=0;const set=a=>{if(q)return;q=requestAnimationFrame(()=>{q=0;document.documentElement.style.setProperty('--la',a+'deg');document.getElementById('eg')?.setAttribute('gradientTransform',`rotate(${(a+45)/4} .5 .5)`);});};
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){addEventListener('pointermove',e=>{if(e.pointerType==='mouse')set(Math.round(-45+(e.clientX/innerWidth-.5)*110+(e.clientY/innerHeight-.5)*50));},{passive:true});addEventListener('scroll',()=>set(Math.round(-45+scrollY/8%360)),{passive:true});}}
+/* 玻璃的手感：游標靠近微微跟著走；按下鼓起、往拖的方向拉長；放開彈回 */
+{const p=$('cloud'),w=document.createElement('div');w.className='lift';p.before(w);w.append(p);p.insertAdjacentHTML('beforeend','<i class="glow"></i>');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,set=(o)=>{for(const k in o)w.style.setProperty(k,o[k]);},cl=(v,m)=>Math.max(-m,Math.min(m,v));let d=null;
+const spot=(el,e)=>{const b=el.getBoundingClientRect();el.style.setProperty('--x',e.clientX-b.left+'px');el.style.setProperty('--y',e.clientY-b.top+'px');return b;};
+const rest=()=>{d=null;w.classList.remove('on');set({'--tx':'0px','--ty':'0px','--sx':1,'--sy':1});};
+w.addEventListener('pointerdown',e=>{d=[e.clientX,e.clientY];spot(p,e);w.classList.add('on');if(!still)set({'--sx':1.035,'--sy':1.05});});
+w.addEventListener('pointermove',e=>{const b=spot(p,e);if(still)return;
+if(d){const x=cl(e.clientX-d[0],80),y=cl(e.clientY-d[1],80);set({'--tx':x*.14+'px','--ty':y*.14+'px','--sx':1.035+Math.abs(x)/1300-Math.abs(y)/2600,'--sy':1.05+Math.abs(y)/900-Math.abs(x)/2000});}
+else if(e.pointerType==='mouse')set({'--tx':((e.clientX-b.left)/b.width-.5)*10+'px','--ty':((e.clientY-b.top)/b.height-.5)*8-4+'px','--sx':1.012,'--sy':1.012});});
+for(const n of['pointerleave','pointercancel','pointerup'])w.addEventListener(n,rest);p.addEventListener('dragstart',e=>e.preventDefault());
+const t=$('tabs');if(t){t.addEventListener('pointerdown',()=>{if(!still)t.classList.add('on');});for(const n of['pointerup','pointerleave','pointercancel'])t.addEventListener(n,()=>t.classList.remove('on'));}}
+round();new ResizeObserver(round).observe($('cloud'));
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+$('main').addEventListener('click',e=>{const t=e.target.closest('[data-k]'),r=e.target.closest('#tabs button');
+if(r){room=r.dataset.r;for(const b of $('tabs').querySelectorAll('button'))b.setAttribute('aria-pressed',b===r);for(const b of $('grid').children)b.hidden=room!=='全部'&&b.dataset.r!==room;lay();slide();if(!calm)pill.animate([{scale:'1 1'},{scale:'1.22 1.1',offset:.3},{scale:'.95 1.04',offset:.65},{scale:'1 1'}],{duration:620,easing:'ease-out'});if(!calm)[...$('grid').children].filter(b=>!b.hidden).slice(0,14).forEach((b,i)=>b.animate([{opacity:0,transform:'translateY(18px) scale(.985)'},{opacity:1,transform:'none'}],{duration:520,delay:i*28,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'}));if($('grid').getBoundingClientRect().top<60)$('grid').scrollIntoView();}
+if(t){kind=t.dataset.k;const x=D[kind][+t.dataset.i];list=kind==='photos'&&room!=='全部'?D.photos.filter(p=>p.room===room):D[kind];$('dlg').showModal();show(list.indexOf(x));}});
+$('prev').onclick=()=>show(cur-1);$('next').onclick=()=>show(cur+1);$('shut').onclick=()=>$('dlg').close();
+$('dlg').addEventListener('close',()=>{if(!$('dlg').open){stopFilm();$('stage').innerHTML='';}});
+$('dlg').addEventListener('keydown',e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+let x0=null;$('stage').addEventListener('touchstart',e=>{x0=e.touches.length===1&&kind==='photos'?e.touches[0].clientX:null;},{passive:true});
+$('stage').addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(cur+(d<0?1:-1));x0=null;});
+}
+</script>
+</body>
+</html>

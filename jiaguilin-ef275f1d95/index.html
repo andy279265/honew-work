@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>甲桂林接待中心｜空間攝影交付</title>
+<style>
+@font-face{font-family:"Zen Kaku Gothic Antique";font-weight:300;font-display:swap;src:url(font/zen300.woff2) format("woff2")}
+@font-face{font-family:"Zen Kaku Gothic Antique";font-weight:400;font-display:swap;src:url(font/zen400.woff2) format("woff2")}
+@font-face{font-family:"Zen Kaku Gothic Antique";font-weight:500;font-display:swap;src:url(font/zen500.woff2) format("woff2")}
+
+:root{--ink:#1d1d1b;--mute:#8a877f;--line:#e4e1da;--bg:#f7f6f2;--acc:#3f5a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic Antique","Helvetica Neue",sans-serif;font-weight:400;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.hero{position:relative;height:88vh;min-height:520px;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 40%,rgba(0,0,0,.55))}
+.hero .t{position:absolute;left:6vw;right:6vw;bottom:7vh;color:#fff;z-index:1}
+.eyebrow{font-size:12px;letter-spacing:.32em;opacity:.85;text-transform:uppercase}
+h1{font-weight:300;font-size:clamp(34px,5.4vw,68px);letter-spacing:.08em;margin:.35em 0 .25em}
+.meta{font-size:14px;letter-spacing:.12em;opacity:.9}
+.wrap{max-width:1360px;margin:0 auto;padding:0 5vw}
+.bar{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding:44px 0 36px;border-bottom:1px solid var(--line)}
+.bar p{font-size:14px;line-height:1.9;color:#55534d;max-width:560px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border:1px solid var(--ink);font-size:14px;letter-spacing:.1em;transition:.2s;background:transparent;cursor:pointer;font-family:inherit;color:var(--ink)}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.fill{background:var(--ink);color:#fff}
+.btn.fill:hover{background:var(--acc);border-color:var(--acc)}
+.btn small{font-size:11px;opacity:.65;letter-spacing:.04em}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);margin:36px 0 56px;border:1px solid var(--line)}
+.spec div{background:var(--bg);padding:20px 22px;font-size:13px;line-height:1.8;color:#55534d}
+.spec b{display:block;font-weight:500;color:var(--ink);font-size:14px;letter-spacing:.1em;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:48px 36px;padding-bottom:80px}
+.card figure{position:relative;overflow:hidden;cursor:zoom-in;background:#e9e7e1;aspect-ratio:3/2}
+.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.card figure:hover img{transform:scale(1.025)}
+.cap{display:flex;justify-content:space-between;align-items:baseline;padding-top:14px;gap:12px}
+.no{font-size:13px;letter-spacing:.18em;color:var(--mute)}
+.dl{display:flex;gap:18px;font-size:13px;letter-spacing:.08em}
+.dl a{border-bottom:1px solid transparent;padding-bottom:2px;transition:.2s}
+.dl a:hover{border-color:var(--ink)}
+.dl a span{color:var(--mute);font-size:11px;margin-left:4px}
+.nb{white-space:nowrap}
+.dl a{position:relative}.dl a::after{content:"";position:absolute;inset:-12px -9px}
+html:has(.lb.on){overflow:hidden}
+.lb .pv,.lb .nx{text-shadow:0 0 3px rgba(0,0,0,.9),0 0 12px rgba(0,0,0,.8)}
+@media(max-width:1100px){.lb .pv,.lb .nx{opacity:1}}
+.lb .info a{position:relative}.lb .info a::after{content:"";position:absolute;inset:-14px -9px}
+@media(max-width:760px){.lb .info{bottom:44px}}
+@media(max-width:1360px){.hero .t{left:5vw;right:5vw}}
+.more{align-self:end;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding:18px 0 1px;transition:border-color .2s}
+.more b{display:block;font-weight:400;font-size:16px;letter-spacing:.1em;margin-bottom:6px}
+.more .ml span{display:block;font-size:13px;line-height:1.7;letter-spacing:.06em;color:var(--mute)}
+.more .ar{font-size:18px;line-height:1.3;color:var(--mute);transition:.25s}
+.more:hover{border-color:var(--ink)}.more:hover .ar{color:var(--ink);transform:translateX(5px)}
+footer{border-top:1px solid var(--line);padding:36px 0 56px;font-size:12px;letter-spacing:.14em;color:var(--mute);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.lb{position:fixed;inset:0;background:#171716;display:none;align-items:center;justify-content:center;z-index:9}
+.lb.on{display:flex}
+.lb img{max-width:94vw;max-height:84vh;object-fit:contain}
+.lb .x,.lb .pv,.lb .nx{position:absolute;color:#fff;background:none;border:0;font-size:28px;cursor:pointer;padding:18px;opacity:.75;font-family:inherit}
+.lb .x{top:8px;right:12px}.lb .pv{left:8px;top:50%;transform:translateY(-50%)}.lb .nx{right:8px;top:50%;transform:translateY(-50%)}
+.lb .info{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#ddd;font-size:13px;letter-spacing:.12em}
+.lb .info a{margin:0 10px;border-bottom:1px solid #777;padding-bottom:2px}
+@media(max-width:760px){.grid{grid-template-columns:1fr;gap:40px}.hero{height:70vh}.bar{padding:32px 0 28px}.btns{flex-direction:column;width:100%}.btn{width:100%;justify-content:space-between}.lb .pv,.lb .nx{display:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="img/01-1400.webp" srcset="img/01-1400.webp 1400w,img/01.webp 2400w,img/01-3000.webp 3000w" sizes="(max-width:760px) 800px, max(100vw,132vh)" fetchpriority="high" style="background:url(data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAACwBQCdASogABUAPrVMoEsnJCMhsBgIAOAWiWIAsPLwDltst46AN3VwRSrJR64kWNOS12tyvWAA/tYpvhPJ4Gt6s16nSgwju4Zax3Sz/yuwdObbiwRYn5Hj8Yoil3MW4ZsPJNe3lTTXoDNUjJBwTiN7Z7apuU0IFzM7xIKusbPGGdsk+QcadT9eos7OEkhSb65Bl7lA8tYdxunbEij8esUsK79FvWMWCxtb9lVH+i2JRKE0SY2wIxJz3fvvvCjj2dHDMJCd0/Qco+kBH/SxM2fBWMJQ49v+qkqd+HwvNSNwGSsAAAA=) center/cover" alt="甲桂林接待中心">
+  <div class="t">
+    <div class="eyebrow">Honew Studio × 達奧植物規劃</div>
+    <h1>甲桂林接待中心</h1>
+    <div class="meta">空間攝影｜2026.12｜共 13 張</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="bar">
+    <p><span class="nb">感謝合作。</span><span class="nb">以下是本案全部成品，</span><span class="nb">可點圖放大瀏覽，</span><span class="nb">單張或整包下載。</span><br><span class="nb">網頁檔適合社群、</span><span class="nb">官網使用；</span><span class="nb">印刷檔適合輸出、</span><span class="nb">大圖印刷。</span></p>
+    <div class="btns">
+      <a class="btn fill" id="allWeb" target="_blank" rel="noopener">全部下載・網頁檔 <small>約 34MB</small></a>
+      <a class="btn" id="allPrint" target="_blank" rel="noopener">全部下載・印刷檔 <small>約 165MB</small></a>
+    </div>
+  </section>
+
+  <section class="spec">
+    <div><b>網頁檔</b>寬 3000 px・200 dpi・sRGB<br>IG／FB／官網／簡報</div>
+    <div><b>印刷檔</b>寬 6000 px・300 dpi・sRGB<br>海報、輸出、大圖印刷</div>
+    <div><b>使用說明</b><span class="nb">整包下載會開啟</span> <span class="nb">Google 雲端硬碟資料夾，</span><span class="nb">按右上「下載」</span><span class="nb">即打包為 ZIP。</span></div>
+  </section>
+
+  <section class="grid" id="grid"></section>
+
+  <footer>
+    <span>© 2026 候鳥影像工作室 Honew Studio</span>
+    <span>honew-studio.com</span>
+  </footer>
+</main>
+
+<div class="lb" id="lb">
+  <button class="x" aria-label="關閉">✕</button>
+  <button class="pv" aria-label="上一張">‹</button>
+  <img alt="">
+  <button class="nx" aria-label="下一張">›</button>
+  <div class="info"></div>
+</div>
+
+<script>
+const FOLDER={web:"1eqF9vdLba0Ni9VXncf8DNvKK-HWkyajL",print:"1dI3B2CBUSIoVP-A63S2ymy50puZJeNhK"};
+const WEB=["12K8t_pb_9reEPshKQylmIo1SGM-nPhOC","1phHPWIrp5Mghl5jNYcSF6UG2MlzNV1TD","16BMCGyTHoKyedsJ1BFitYYLH-9O8J-pL","18Wt1qBRChrc7oGwswXqaDUFJhlq8Vv-y","15M58Ml3gyVIS5YdO5m8VNa2Xb0Js3utd","15Md7fRaVH-l0TWldXQPhN8KHKOKC-Kja","14Jk8TGWXz_yUOb7EfdBgnAj4gXm2NGVV","1ln9Rjg5bAC3qD3fTFOap278k8GnyjEvm","1JGw161ZApu2Udoh2m9MGWJTtuDgTW74l","1NRcN1A3XPCri4AhCVx2IrfwQeKeC9rUt","1FL76H-l_UH1Frf57kUPvppgw61Vb6jLi","1_XPU3wyqZm6g1UaK6UT-vxUJfHEepNPD","19-LiPxl7hGXSM82ml_dwKVg9QCG7qDZa"];
+const PRINT=["13vgoVCZIv12KrVhkHD2MdsAOHYR_vWT8","1C45HEt6XIRutyJY9h0qSsIUCY5zC4w3M","1NpnXYr8aMYSDqRhdc70Q6xE5yFhQHqOr","16XCTkr-7ZWMvOYZxvqcrOZqh9ZrnI4T-","1HoPp85Gi1cDOZZLlH4sBeV10DnCl9Oid","1yeDdgRUcinfTrKqHK_25S5Hf6hbv3PPJ","1YE05YUQgpEom_Bng5vosxrzs6I_chGRF","1hTSbj5aLtbyclOVGZHCK4qs9uec6CwMn","1UEtNMcqHJXTLtR50Jb-fnpEb7aAZ_LCd","1bOA1Py_G64Azf0ZmNa2WEkPMK3Gz4wms","1m3iH8YQke1IUym-sGsqZw8g-emGFvkk4","1QqwSUsNwJwAr76C1gdVDv0ek7vi9NfIJ","17eOPJfBDG1i9B50u0eZbwYp1Txganm_a"];
+const dl=id=>"https://drive.google.com/uc?export=download&id="+id;
+const pad=n=>String(n).padStart(2,"0");
+const BLUR=["url(data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAACwBQCdASogABUAPrVMoEsnJCMhsBgIAOAWiWIAsPLwDltst46AN3VwRSrJR64kWNOS12tyvWAA/tYpvhPJ4Gt6s16nSgwju4Zax3Sz/yuwdObbiwRYn5Hj8Yoil3MW4ZsPJNe3lTTXoDNUjJBwTiN7Z7apuU0IFzM7xIKusbPGGdsk+QcadT9eos7OEkhSb65Bl7lA8tYdxunbEij8esUsK79FvWMWCxtb9lVH+i2JRKE0SY2wIxJz3fvvvCjj2dHDMJCd0/Qco+kBH/SxM2fBWMJQ49v+qkqd+HwvNSNwGSsAAAA=)","url(data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAACQBQCdASogABUAPrVMoEsnJCMhsBgIAOAWiUAW2TGQCIvdy2sk371F5UKIwD5iijgi8QUiQAD+kb2JTOdRYCZLBnh7AjrojjR7YZBkoeXXUSOpCn9F1cu0FhdwWf3tslx0pSknKQD98ecDv9lml9bNul7agyDX6PKr6QDoR6rzcn1WSQUxPnYNNKpgCX4F++IF1aTuAx0ZBYyTkHcTbxU3dYdv+ZGSPJEwQMvszwDnzm4LdAjsqdpiWwpuGLNmxc45e5W+Lzn46bcFxxk+Cs/06CWtnTtBSKMJk+J/ldthrIKU1kydDfRY8ieo+zpKZN+sBuWRvtneL99y56uS4+/boQpIFAAA)","url(data:image/webp;base64,UklGRjgBAABXRUJQVlA4ICwBAADwBQCdASoVACAAPrVQoEwnJKMiKAqo4BaJZgCdMoR5jzL5yLUsrUR3rC/owNwKPPijxRIkgLjOAAD+3oIserSEx+HpdEgEa6BQHVRAHxZrUeXAfQM/82B4DVbRHoj5apN2A8H+H1xgXfq6k265nW3wJXbL5OIXeGf21LE7XCdPJT4daasDc1kp25vW/LgftnuXdSnOe3HpLvy0vtFZID959LqK9L2FtP4yd8943dIlPb3f0tfix88a8d9V4EorL6AZBsp8hnpcFoBEc8jNYROilzhzZ7X0vv0qsAgEASmZhIH3gKM5t8poHXExxsSfPrhRAzVWR63jHQFzT6t8y5/y5E/kzGxeQchDX12NFhNfr/fb/+u1UPYV+ysH3kiwFbDStsR7h/gc74xAAAA=)","url(data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAADwBQCdASogABUAPrVMn0mnJKKhMAgA4BaJYwCdAywYfFnYW/2Mbv3q8qnfnVgIa/hFqHQ6waO6wAD+5EmKO48E4FRfTvgmR1wTF0JQYYk4SGzGb9h1t2YAT2mJwvtUNqPx5v8/tv0/lX/JtpDpPxxWv8ua7QbdguoHoIXWuLCf3Zdt59NdmI5CBZEQopKKy/4o3csccbm/9qL+ANShvGzXVNLHIb1bl04YMqVcNTP/mOdmsrieF3bQ6+B55Ufk1X58BC+BDGf4h4Srv/E6GCvyRhXn8yfSfvx+PzZ6BZmGKDVnf5OIjrN8BnqD8wHwEJeAaQ8DGa69FXpp8bDBrrf5Qvab+eRovwz/8rL6AQSWF+N8HgGBaTW5nDf8EuEwAAA=)","url(data:image/webp;base64,UklGRiQBAABXRUJQVlA4IBgBAABQBgCdASogABUAPrVKnkmnJCKhMAgA4BaJYwCdBvA1Z/QFU0M72fn1PDGIhiG7cDSW8/M0npnLF+SQZAD+d2EOZ5T62KTwpRIhlo/sKpp4MQMGVrSl3i6q+CJHpDrLoilDSj7hnxDC7w0ZcuJooeYLgoLjgYwaV1HeaDCN9IFAtSWNc98synfDcrzhwG1D7hzxmCYLMsn+K5YpzKwMm8ccK9Ol5Q2Q5L8wrkr0g8EHhVMk/3prGYxhLomA3GlCs9CG6P8/L+P/RR9UD1esPbB3SS+XW6vqppcP+PWkPks/Ap1bughm25ZdrJ0n/E77dsjzGNx0dF9LWa/bkTJaDHnV1diqneE5yvEhKJkneAEanmjFkeoIIAAA)","url(data:image/webp;base64,UklGRjoBAABXRUJQVlA4IC4BAABwBQCdASogABUAPrVKnUmnJCKhMAgA4BaJQBadMZUY0QR2FTfFm4NUiUs3LCoicwgp0zzAAP72yCKDG7KlKWx/unazy17wujgDN6blQ1Lo8qs5373mzvzdTIEyOzxoe9d6+Og/a4i1TG8rWEV2av+aFpCO16RFFyUjjN28Cl3yN74YpFhjX1Vz/0ar5iIUo77HYdNNNaSsEtdPebcKA0hF1LLDNpWoQ56p1ST2jk9sarjXDT658Lmb72lwQD/8q0xI246//3PT/x9boI7um+9mEtbX19OtR+w7h8lHbf5TW9a67Bzdv34TxkhysV9q3/lq9+pshOBo+GlhXFps8QYfTnLLX5Tqn7+zq+L+drF+j+M8BOIE/950pt3Y+OZQkYRyOf/+gBO1BY3wfQAAAA==)","url(data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAABwBQCdASogABUAPrVInUmnJCKhMAgA4BaJYwCnJf/t1SRAct40k1xloDzLGIiXPObEW3koAP7h6UIjU31MYLNxLvaq5d+R49qeX2C49lsmAMU5oCtUyVUzYXeEdOj2Y51I41SAv/iLhN9Ar1UHII211YH59tstojK+QowspYW/KTkecgMaISzYpBsE0T1wBwHHkuMHVHES0qq8hc7sjsVuBfyEy/NHLqWzoOJqfUdFCdNpNVOlJF/TGNl5ZKiGX0C8FqNnWXDV0A8QbcBSE4HyY3TzFONT6mgFuC9TMBkS8VCI5v/lO/+Tujpb6t8Pym04kWwgcQBF8AAA)","url(data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABQBQCdASoVACAAPrVIoUunI6MhsBgIAOAWiWUAxNwIAdN0QTIJCzf89gw/JePYFjzE9YAA/ub0t+ZhOgijq5N4kn7LnTQKr1Z5vO7qKf/fTYVphB82DzERVl64Ol47HT+IrfForc7SLJZ+wr9sWSeiF2Bk28iI4gVEUthUQtBTMkKaykUUl/vUc5yftNZRfzZ4jL0jiUrg63MEAsK92YliMUTDxTUWOUP8hYJT2vNAR8htoWB7oy+WbzYdrolc2QRngAAA)","url(data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAABwBgCdASogABUAPrVKnkmnJCKhMAgA4BaJZwDM0y7GAFT/uYHHlZ4UofWhvPjZJT9SYxyAC8XEreT1g4AA/sKOyOwTiU4wQtHYtKzSq3x5Z04HWCSC6KyFXI4muH9HfpuvDVQeENhXYmKZhrYxIZiVb4ZAmUeSukvlbzSZLQAyDUnNrAGjQWj70Nd0nulddZpOT+mLwHFw0VUqGWqz4K51dNSURriIHoD1D/wp2qIWAcpR/cZQlJSTOXVxaI15CD4NczkG9hltBJwwBkqc2CPo/L1konaoZH+bcDMYteRvQbpU1S+o2N7/rr94O3EMya39WP5DHxm/TWEtr/fU6LGZervHnD0z7Q9nHhMTmd9A3BNFn96z4gVoiPjP/142uKS/CTCLrAsIgBgA)","url(data:image/webp;base64,UklGRj4BAABXRUJQVlA4IDIBAAAwBgCdASogABUAPrVMn0mnJCKhMAgA4BaJQBbfUAXtP3lsyTWGsriNpIDz7t99DLrPsX4ggIddzNQYAPxlJTK4vuCnx5B+ebBKheV32/h96TSIAZdKngZuffx8dslyKPutq5ziKW21Aa18CHMvDDHVYa1TdAuLDKMGFOp8cG9ny4PkLHSeWTXMvhobDdbqRG9eC1cyHSWENeNgzEh6J+19CnMjs7PtKqBhiXeYf4DpzBU5AKzry/N69q5v+yg4ztuOqG2BHBeulKNVRLLeN5E7ogNXv22p7HYTm+kqZ9P4xWjFKPXBoKfAjEIUhDmmaS/kDs9yYlNPfuDe7mAJekpABUyof9a/4qukZ28+2p2w/U8Qpc7UeIRUWh7LmV/ftvlyjqF01gYTiFt7/sY341b+QAA=)","url(data:image/webp;base64,UklGRh4BAABXRUJQVlA4IBIBAADQBQCdASoVACAAPrVKoUunJCMhsBgIAOAWiWMAuzLyJc8k/Uhq05avjp9B3sOiycjjhaDMaOrQAP0DCSNJbZtZ9uDvf4Qd7HKAnaMYsp8IJp8sx24acqV/rCaz8f1nA9Tgk+Jn/rq2CBNWkWbrcTyhA8SMdYfVFW016M/8JT1/pqo9mQgHLhpb3twez7tIIOuplUXBzjQ6BrLQsyI4HT7UlmwJlTRSnCZqTsyPmHxTCbYff+TzFQ5HjVsp5xIpyiG+S23gfe7F9DfnSV7AejPP3S50j+pmoId1wBGCFpVTqPyTjLwArFu2MrQc1iA76ozkVT2koNAMrpJ44X1dQeV67ss1sCoVZ0Q8USWP7c1gAAAA)","url(data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABwBQCdASoVACAAPrFIn0mnJCMhMBgMAOAWCUAXvD/8C2L0E01JYThXCeu20JJjYDfUXxvgAPl74HOd1Rs3qXmf6KZjeT0o3fHxMGYHJ7kLmBzjvB8cqtWOFLdCRlzn7POq5KVsFLBv8P/l//OEgAf0kpIkTb2MypA5KiepsIXMOcDLmDLZY6Zcs7MLK2vdO8l1pLXTfEuVfkv+aTE2MJ6QXCVtkfG7DIyHbHyMtVepWJtaPRWNjvDb3V50oAAA)","url(data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAQBQCdASogABUAPrVQo0unJKMhqAqo4BaJYgC2ymwHWlZtb/ysXjQjci40eGgM9QNAAP7tP0Gy++2k6CmpaGsTV3oQLWmjsfrXqHWwgG6MiYU42cd4HbLOygdpy4TKCdTmMb99fu2jNwhBkd4ZrgHowybPB9LjAEpCe8pJnvIsvlw+yswWWJgVPuNtLjNcmoUVqIS1NYCjgdL5EF86mI/CvjCQnhlX2BExEVna5mpfem6WoH9/rg9tlSEecjYQe5hrKyGrvbGM4/VFLS25Nd7KzK3aUhB1rqdtF1k3g3gjoV8EgznlVzOSqEJMu5rkvldmwAAA)"],POR=[3,8,11,12];
+const big=(im,i)=>{const p=POR.includes(i),n="img/"+pad(i);im.sizes=`min(94vw,${p?56:126}vh)`;im.srcset=`${n}-1400.webp 1400w,${n}.webp 2400w`;im.src=n+".webp";return im};
+document.getElementById("allWeb").href="https://drive.google.com/drive/folders/"+FOLDER.web;
+document.getElementById("allPrint").href="https://drive.google.com/drive/folders/"+FOLDER.print;
+const g=document.getElementById("grid");
+for(let i=1;i<=13;i++){
+  g.insertAdjacentHTML("beforeend",`<article class="card"><figure data-i="${i}" style="background:${BLUR[i-1]} 50% ${i==3?6:50}%/cover"><img loading="lazy" decoding="async" src="img/s/${pad(i)}.webp" data-f="img/${(POR.includes(i)?"c/":"")+pad(i)}-1400.webp" alt="甲桂林接待中心-${i}"></figure>
+  <div class="cap"><span class="no">${pad(i)} / 13</span><span class="dl"><a href="${dl(WEB[i-1])}">網頁檔<span>3000px</span></a><a href="${dl(PRINT[i-1])}">印刷檔<span>6000px</span></a></span></div></article>`);
+}
+g.insertAdjacentHTML("beforeend",`<a class="more" href="process/"><span class="ml"><b>從原始檔到精修</b><span>看這 13 張照片修圖前後的變化</span></span><span class="ar" aria-hidden="true">→</span></a>`);
+addEventListener("load",async()=>{const L=[...g.querySelectorAll("img")],d=i=>{const b=i.getBoundingClientRect();return Math.abs(b.top+b.bottom-innerHeight)};await Promise.all(L.map(i=>{i.loading="eager";return i.complete||new Promise(r=>i.onload=i.onerror=r)}));const go=async()=>{while(L.length){const i=L.splice(L.indexOf(L.reduce((a,b)=>d(b)<d(a)?b:a)),1)[0],f=i.cloneNode();f.loading="eager";f.decoding="sync";f.src=i.dataset.f;try{await f.decode();i.replaceWith(f)}catch{}}};go();go();go()});
+const lb=document.getElementById("lb"),inf=lb.querySelector(".info");let lbi=lb.querySelector("img"),cur=1;
+function show(i){cur=(i+12)%13+1;const im=new Image(),p=POR.includes(cur);im.alt="甲桂林接待中心-"+cur;im.style.cssText=`width:min(94vw,${p?56:126}vh);aspect-ratio:${p?"2/3":"3/2"};background:${BLUR[cur-1]} center/cover`;im.onload=()=>big(new Image(),cur%13+1);big(im,cur);lbi.replaceWith(im);lbi=im;inf.innerHTML=`${pad(cur)} / 13　<a href="${dl(WEB[cur-1])}">下載網頁檔</a><a href="${dl(PRINT[cur-1])}">下載印刷檔</a>`;lb.classList.add("on")}
+g.addEventListener("click",e=>{const f=e.target.closest("figure");if(f)show(+f.dataset.i)});
+lb.querySelector(".x").onclick=()=>lb.classList.remove("on");
+lb.querySelector(".pv").onclick=()=>show(cur-1);lb.querySelector(".nx").onclick=()=>show(cur+1);
+lb.addEventListener("click",e=>{if(e.target===lb)lb.classList.remove("on")});
+document.addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+let tx,ty;const zm=()=>window.visualViewport&&visualViewport.scale>1.05;
+lb.addEventListener("touchstart",e=>{tx=e.touches.length>1||zm()?null:e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+lb.addEventListener("touchmove",e=>{if(e.touches.length>1)tx=null;else if(!zm())e.preventDefault()},{passive:false});
+lb.addEventListener("touchend",e=>{if(tx==null)return;const t=e.changedTouches[0],x=t.clientX-tx,y=t.clientY-ty;tx=null;if(Math.abs(x)>40&&Math.abs(x)>Math.abs(y)*1.3)show(cur+(x<0?1:-1))});
+</script>
+</body>
+</html>
